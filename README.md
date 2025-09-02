@@ -32,6 +32,17 @@ A simple GUI application for translating text between languages using Google Tra
 - Select the target language from the dropdown.
 - Click "Translate" to see the translated text.
 
+## Screenshots
+
+### Initial GUI
+![Initial GUI](Output Images/Intial User Interface.png)
+
+### English → Hindi
+![English to Hindi](Ouput Images/English to Hindi.png)
+
+### Hindi → Telugu
+![Hindi to Telugu](Ouput Images/Hindi to telugu.png)
+
 ## Notes
 
 - Internet connection is required for translation.
